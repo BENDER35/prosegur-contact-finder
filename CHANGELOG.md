@@ -7,7 +7,7 @@ Primera versión pública.
 ### Añadido
 
 - Buscador de contactos y personas de referencia de Prosegur.
-- 72 contactos, 24 personas y 31 fuentes oficiales documentadas.
+- 72 contactos, 24 personas y 32 fuentes oficiales documentadas.
 - Implementación .NET autocontenida para Windows (`win-x64`, un solo `.exe`).
 - Implementación Java sin dependencias para Linux/macOS (JAR ejecutable).
 - Comandos `search`, `list`, `contacts`, `people`, `sources`, `check-sources`, `stats`, `version` y `help`.

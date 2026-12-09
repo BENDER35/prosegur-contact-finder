@@ -13,7 +13,7 @@ Datuak Prosegur-en orrialde ofizial eta publikoetatik datoz. Aplikazioak konexio
 
 - 72 kontaktu (erakundeak, bulegoak eta arreta-kanalak).
 - 24 erreferentzia-pertsona (administrazio-kontseiluak, zuzendaritza eta kontaktu publikoak).
-- 31 iturri ofizial dokumentatu.
+- 32 iturri ofizial dokumentatu.
 - 17 herrialde/esparru, enpresako kontaktu globalak barne.
 - Bilaketa azenturik eta maiuskulari-kontrakorik gabea, iragazkiak, taula/JSON/CSV irteera.
 - Interfazea gaztelaniaz, ingelesez, euskaraz eta asturieraz.

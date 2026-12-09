@@ -13,7 +13,7 @@ Los datos vienen de páxines oficiales y públiques de Prosegur. L'aplicación f
 
 - 72 contactos d'organizaciones, oficines y canales d'atención.
 - 24 persones de referencia (consejos d'alministración, direición y contactos públicos).
-- 31 fontes oficiales documentaes.
+- 32 fontes oficiales documentaes.
 - 17 países/ámbitos, incluyíos los contactos corporativos globales.
 - Búsqueda ensin tildes nin mayúscules, filtros, salida en tabla, JSON y CSV.
 - Interfaz en castellanu, inglés, vascu y asturianu.

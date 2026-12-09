@@ -13,7 +13,7 @@ Los datos proceden de páginas oficiales y públicas de Prosegur. La aplicación
 
 - 72 contactos de organizaciones, oficinas y canales de atención.
 - 24 personas de referencia (consejos de administración, dirección y contactos públicos).
-- 31 fuentes oficiales documentadas.
+- 32 fuentes oficiales documentadas.
 - 17 países/ámbitos, incluidos los contactos corporativos globales.
 - Búsqueda sin tildes ni mayúsculas, filtros, salida en tabla, JSON y CSV.
 - Interfaz en español, inglés, euskera y asturiano.
