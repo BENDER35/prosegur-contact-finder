@@ -186,7 +186,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 ├── linux/                 # shell launcher for the JAR
 ├── scripts/               # build, test and packaging scripts
 ├── docs/                  # READMEs and tutorials in 4 languages
-└── .github/, .gitlab-ci.yml  # automatic GitHub ↔ GitLab mirror
+└── .github/               # GitHub → GitLab mirror workflow
 ```
 
 ## Tutorial
@@ -198,7 +198,7 @@ The [English tutorial](GUIA_DIDACTICA.en.md) walks through installation, usage, 
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Both repositories are synchronized automatically in both directions through GitHub Actions and GitLab CI.
+Both repositories are synchronized automatically in both directions: GitHub Actions sends GitHub changes to GitLab (and checks GitLab every 5 minutes as a safety net), while GitLab's native push mirror sends GitLab changes to GitHub instantly.
 
 ## Disclaimer
 

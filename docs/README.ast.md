@@ -186,7 +186,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 ├── linux/                 # llanzador de shell pal JAR
 ├── scripts/               # compilación, pruebas y empaquetáu
 ├── docs/                  # README y guíes didáutiques en 4 llingües
-└── .github/, .gitlab-ci.yml  # espeyu automáticu GitHub ↔ GitLab
+└── .github/               # workflow d'espeyu GitHub → GitLab
 ```
 
 ## Guía didáutica
@@ -198,7 +198,7 @@ La [guía didáutica n'asturianu](GUIA_DIDACTICA.ast.md) esplica paso a pasu có
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Los dos repositorios sincronícense automáticamente nes dos direiciones mediante GitHub Actions y GitLab CI.
+Los dos repositorios sincronícense automáticamente nes dos direiciones: GitHub Actions unvia los cambeos de GitHub a GitLab (y comprueba GitLab cada 5 minutos como rede de seguridá), ente que l'espeyu de push nativu de GitLab unvia los cambeos de GitLab a GitHub al instante.
 
 ## Avisu
 

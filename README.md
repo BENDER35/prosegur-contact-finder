@@ -188,7 +188,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 ├── linux/                 # lanzador de shell para el JAR
 ├── scripts/               # compilación, pruebas y empaquetado
 ├── docs/                  # README y guía didáctica en 4 idiomas
-└── .github/, .gitlab-ci.yml  # espejo automático GitHub ↔ GitLab
+└── .github/               # workflow de espejo GitHub → GitLab
 ```
 
 ## Guía didáctica
@@ -200,7 +200,7 @@ La [guía didáctica en español](docs/GUIA_DIDACTICA.md) explica paso a paso c�
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Ambos repositorios se sincronizan automáticamente en las dos direcciones mediante GitHub Actions y GitLab CI.
+Ambos repositorios se sincronizan automáticamente en las dos direcciones: GitHub Actions envía los cambios de GitHub a GitLab (y comprueba GitLab cada 5 minutos como red de seguridad), mientras que el espejo de push nativo de GitLab envía los cambios de GitLab a GitHub al instante.
 
 ## Aviso
 

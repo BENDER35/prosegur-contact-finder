@@ -186,7 +186,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 ├── linux/                 # JARra abiarazteko shell scripta
 ├── scripts/               # konpilazio, proba eta paketatze scriptak
 ├── docs/                  # README eta gida didaktikoak 4 hizkuntzatan
-└── .github/, .gitlab-ci.yml  # GitHub ↔ GitLab ispilu automatikoa
+└── .github/               # GitHub → GitLab ispilu workflow-a
 ```
 
 ## Gida didaktikoa
@@ -198,7 +198,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Bi biltegiak automatikoki sinkronizatzen dira norabide bietan GitHub Actions eta GitLab CI erabiliz.
+Bi biltegiak automatikoki sinkronizatzen dira norabide bietan: GitHub Actionsek GitHub-eko aldaketak GitLab-era bidaltzen ditu (eta GitLab bost minutuan behin egiaztatzen du segurtasun-neurri gisa), eta GitLab-en push ispilu natiboak GitLab-eko aldaketak berehala bidaltzen ditu GitHub-era.
 
 ## Oharra
 
