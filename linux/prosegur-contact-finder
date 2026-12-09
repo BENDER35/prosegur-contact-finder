@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+# Lanzador del CLI Java. Mantiene el JAR junto a este script.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if ! command -v java >/dev/null 2>&1; then
+    echo "Error: se necesita Java 17 o superior (comando 'java')." >&2
+    exit 1
+fi
+exec java -jar "$DIR/prosegur-contact-finder.jar" "$@"

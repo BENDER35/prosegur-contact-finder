@@ -1,0 +1,32 @@
+id,title,url,type,last_checked,notes
+corp_home,Prosegur - web corporativa,https://www.prosegur.com/,web,2026-12-09,Información corporativa y enlaces a países.
+corp_ir,Prosegur - Contacto Inversores,https://www.prosegur.com/accionistas-inversores/contacto-inversores,web,2026-12-09,"Dirección, correo y teléfono de atención al accionista."
+corp_gov,Prosegur - Consejo de Administración y Comisiones,https://www.prosegur.com/accionistas-inversores/gobierno-corporativo/consejos-adm-com-delegadas,web,2026-12-09,Composición del consejo y comisiones.
+corp_profiles,Prosegur - Perfiles de consejeros,https://www.prosegur.com/accionistas-inversores/gobierno-corporativo/consejos-adm-com-delegadas/perfiles-consejeros,web,2026-12-09,Biografías de los consejeros.
+corp_press,Prosegur - Prensa,https://www.prosegur.com/media/prensa,web,2026-12-09,Sala de prensa corporativa.
+corp_ethics,Prosegur - Canal Ético,https://www.prosegur.com/canal-etico,web,2026-12-09,Canal ético y de denuncias.
+cash_ir,Prosegur Cash - Contacto Inversores,https://www.prosegurcash.com/accionistas-inversores/contacto-inversores,web,2026-12-09,Atención al accionista de Prosegur Cash.
+cash_gov,Prosegur Cash - Consejo de Administración,https://www.prosegurcash.com/accionistas-inversores/gobierno-corporativo/consejos-adm-com-delegadas,web,2026-12-09,Composición del consejo de Prosegur Cash.
+cash_profiles,Prosegur Cash - Perfiles de consejeros,https://www.prosegurcash.com/accionistas-inversores/gobierno-corporativo/consejos-adm-com-delegadas/perfiles-consejeros,web,2026-12-09,Biografías de los consejeros de Prosegur Cash.
+es_contact,Prosegur España - Contacto,https://www.prosegur.es/contacto,web,2026-12-09,"Teléfonos de atención de alarmas, cash y seguridad."
+es_madrid,Prosegur España - Delegación Madrid,https://www.prosegur.es/negocios-y-pymes/seguridad/delegaciones/madrid,web,2026-12-09,Dirección de la delegación de Madrid.
+es_barcelona,Prosegur España - Delegación Barcelona,https://www.prosegur.es/negocios-y-pymes/seguridad/delegaciones/barcelona,web,2026-12-09,Dirección de la delegación de Barcelona.
+es_valencia,Prosegur España - Delegación Valencia,https://www.prosegur.es/negocios-y-pymes/seguridad/delegaciones/valencia,web,2026-12-09,Dirección de la delegación de Valencia.
+es_sevilla,Prosegur España - Delegación Sevilla,https://www.prosegur.es/negocios-y-pymes/seguridad/delegaciones/sevilla,web,2026-12-09,Dirección de la delegación de Sevilla.
+pt_home,Prosegur Portugal - Web,https://www.prosegur.pt/,web,2026-12-09,Teléfono de contacto publicado en la portada.
+uk_contact,Prosegur UK - Contact,https://www.prosegur.co.uk/about/contact,web,2026-12-09,"Dirección, correo y teléfono de Prosegur UK."
+de_imprint,Prosegur Germany - Impressum,https://www.prosegur.de/impressum,web,2026-12-09,Datos legales y de contacto de Prosegur Cash Services Germany.
+us_contact,Prosegur USA - Contact,https://www.prosegur.us/about/contact,web,2026-12-09,Correo de contacto general y empleo.
+us_locations,Prosegur USA - Office Locations,https://www.prosegur.us/about/office-locations,web,2026-12-09,Ciudades con oficina o cobertura en EE. UU.
+mx_contact,Prosegur México - Contacto,https://www.grupoprosegur.com.mx/contacto,web,2026-12-09,Teléfonos de contacto comercial.
+br_contact,Prosegur Brasil - Contato,https://www.prosegur.com.br/contato,web,2026-12-09,Central de atención y WhatsApp.
+ar_contact,Prosegur Argentina - Contacto,https://www.prosegur.com.ar/contacto-clientes,web,2026-12-09,"Canales de atención, seguridad, cash y prensa."
+cl_contact,Prosegur Chile - Contacto clientes,https://www.prosegur.cl/contacto-clientes,web,2026-12-09,"Dirección, teléfonos y correos de atención."
+co_contact,Prosegur Colombia - Atención al cliente,https://www.prosegur.com.co/atencion-al-cliente,web,2026-12-09,Teléfono de atención de alarmas.
+pe_contact,Prosegur Perú - Clientes,https://www.prosegur.com.pe/clientes,web,2026-12-09,Teléfono de atención de alarmas.
+uy_home,Prosegur Uruguay - Web,https://www.prosegur.com.uy/,web,2026-12-09,Teléfono y correo de alarmas.
+py_contact,Prosegur Paraguay - Contacto clientes,https://www.prosegur.com.py/contacto-clientes,web,2026-12-09,"Teléfonos, correos y dirección."
+sg_contact,Prosegur Singapore - Contact Us,https://www.prosegur.com.sg/contact-us,web,2026-12-09,Dirección y teléfonos de la oficina de Singapur.
+cn_contact,Prosegur China - 联系我们,https://www.prosegurchina.com/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC,web,2026-12-09,Contacto comercial y de marketing.
+au_home,Armaguard (Prosegur Australia) - Web,https://www.armaguard.com.au/,web,2026-12-09,"Teléfono y dirección de Armaguard, empresa del grupo Prosegur."
+wikipedia,Wikipedia - Prosegur,https://es.wikipedia.org/wiki/Prosegur,reference,2026-12-09,Contexto histórico y datos generales de la compañía.
