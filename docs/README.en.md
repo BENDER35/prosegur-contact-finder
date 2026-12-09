@@ -198,7 +198,7 @@ The [English tutorial](GUIA_DIDACTICA.en.md) walks through installation, usage, 
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Both repositories are synchronized automatically in both directions: GitHub Actions sends GitHub changes to GitLab (and checks GitLab every 5 minutes as a safety net), while GitLab's native push mirror sends GitLab changes to GitHub instantly.
+Both repositories are synchronized automatically in both directions: GitHub Actions sends GitHub changes to GitLab and checks GitLab every 5 minutes to bring back changes made there; GitLab's native push mirror also replicates GitLab changes to GitHub. Merge conflicts stop the process so they can be resolved manually.
 
 ## Disclaimer
 

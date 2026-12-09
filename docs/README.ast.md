@@ -198,7 +198,7 @@ La [guía didáutica n'asturianu](GUIA_DIDACTICA.ast.md) esplica paso a pasu có
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Los dos repositorios sincronícense automáticamente nes dos direiciones: GitHub Actions unvia los cambeos de GitHub a GitLab (y comprueba GitLab cada 5 minutos como rede de seguridá), ente que l'espeyu de push nativu de GitLab unvia los cambeos de GitLab a GitHub al instante.
+Los dos repositorios sincronícense automáticamente nes dos direiciones: GitHub Actions unvia los cambeos de GitHub a GitLab y revisa GitLab cada 5 minutos pa traer los cambeos contrarios; amás, l'espeyu de push nativu de GitLab replica en GitHub los cambeos fechos en GitLab. Los conflictos de fusión detienen el procesu pa resolvelos a mano.
 
 ## Avisu
 

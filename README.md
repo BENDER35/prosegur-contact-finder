@@ -200,7 +200,7 @@ La [guía didáctica en español](docs/GUIA_DIDACTICA.md) explica paso a paso c�
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Ambos repositorios se sincronizan automáticamente en las dos direcciones: GitHub Actions envía los cambios de GitHub a GitLab (y comprueba GitLab cada 5 minutos como red de seguridad), mientras que el espejo de push nativo de GitLab envía los cambios de GitLab a GitHub al instante.
+Ambos repositorios se sincronizan automáticamente en las dos direcciones: GitHub Actions envía los cambios de GitHub a GitLab y revisa GitLab cada 5 minutos para traer los cambios contrarios; además, el espejo de push nativo de GitLab replica en GitHub los cambios hechos en GitLab. Los conflictos de fusión detienen el proceso para resolverlos a mano.
 
 ## Aviso
 

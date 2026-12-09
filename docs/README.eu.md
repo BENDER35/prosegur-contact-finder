@@ -198,7 +198,7 @@ RID=win-arm64 scripts/build-dotnet.sh
 - GitHub: <https://github.com/BENDER35/prosegur-contact-finder>
 - GitLab: <https://gitlab.com/BENDER_5000/prosegur-contact-finder>
 
-Bi biltegiak automatikoki sinkronizatzen dira norabide bietan: GitHub Actionsek GitHub-eko aldaketak GitLab-era bidaltzen ditu (eta GitLab bost minutuan behin egiaztatzen du segurtasun-neurri gisa), eta GitLab-en push ispilu natiboak GitLab-eko aldaketak berehala bidaltzen ditu GitHub-era.
+Bi biltegiak automatikoki sinkronizatzen dira norabide bietan: GitHub Actionsek GitHub-eko aldaketak GitLab-era bidaltzen ditu eta GitLab bost minutuan behin egiaztatzen du han egindako aldaketak ekartzeko; gainera, GitLab-en push ispilu natiboak GitLab-eko aldaketak GitHub-era errepikatzen ditu. Fusio-gatazkek prozesua gelditzen dute eskuz konpontzeko.
 
 ## Oharra
 
