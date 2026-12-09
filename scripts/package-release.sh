@@ -13,7 +13,7 @@ ZIP="$ROOT/dist/release/$NAME.zip"
 rm -rf "$STAGE"
 mkdir -p "$STAGE/windows" "$STAGE/linux" "$STAGE/docs" "$STAGE/data"
 
-cp "$ROOT/README.md" "$ROOT/LICENSE" "$STAGE/"
+cp "$ROOT/README.md" "$ROOT/CHANGELOG.md" "$ROOT/LICENSE" "$STAGE/"
 cp "$ROOT"/docs/*.md "$STAGE/docs/"
 cp "$ROOT"/data/*.csv "$STAGE/data/"
 cp "$ROOT/dist/win-x64/prosegur-contact-finder.exe" "$STAGE/windows/"
