@@ -37,7 +37,7 @@ Nun fai falta instalar .NET. Si quies usar los tos propios datos, pon una carpet
 Necesita **Java 17 o superior**. Dende'l ZIP de la release:
 
 ```bash
-cd prosegur-contact-finder-1.0.0/linux
+cd prosegur-contact-finder-1.0.1/linux
 ./prosegur-contact-finder --help
 ./prosegur-contact-finder search "Christian Gut"
 ./prosegur-contact-finder contacts --country ES

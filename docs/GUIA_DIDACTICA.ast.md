@@ -39,7 +39,7 @@ Si nun lu tienes, instala OpenJDK dende'l xestor de paquetes de la to distribuci
 
 ### 3.1 Windows
 
-1. Descarga `prosegur-contact-finder-1.0.0.zip` dende la seición de releases.
+1. Descarga `prosegur-contact-finder-1.0.1.zip` dende la seición de releases.
 2. Fai clic derechu y escueye **Extract All**.
 3. Abre la carpeta `windows`.
 4. Fai clic na barra de direiciones del Explorador, escribe `powershell` y pulsa Enter. Tamién pues abrir PowerShell y navegar con `cd`.
@@ -57,8 +57,8 @@ Pa comprobar que funciona:
 1. Descarga y descomprime'l ZIP:
 
 ```bash
-unzip prosegur-contact-finder-1.0.0.zip
-cd prosegur-contact-finder-1.0.0/linux
+unzip prosegur-contact-finder-1.0.1.zip
+cd prosegur-contact-finder-1.0.1/linux
 ```
 
 2. Da permisos d'execución al llanzador (solo la primer vegada):

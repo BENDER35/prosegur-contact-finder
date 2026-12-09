@@ -39,7 +39,7 @@ If missing, install OpenJDK from your package manager or from <https://adoptium.
 
 ### 3.1 Windows
 
-1. Download `prosegur-contact-finder-1.0.0.zip` from the releases section.
+1. Download `prosegur-contact-finder-1.0.1.zip` from the releases section.
 2. Right-click and choose **Extract All**.
 3. Open the `windows` folder.
 4. Click the Explorer address bar, type `powershell` and press Enter. You can also open PowerShell and use `cd`.
@@ -57,8 +57,8 @@ Verify it works:
 1. Download and extract the ZIP:
 
 ```bash
-unzip prosegur-contact-finder-1.0.0.zip
-cd prosegur-contact-finder-1.0.0/linux
+unzip prosegur-contact-finder-1.0.1.zip
+cd prosegur-contact-finder-1.0.1/linux
 ```
 
 2. Make the launcher executable (first time only):

@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-VERSION="1.0.0"
+VERSION="1.0.1"
 NAME="prosegur-contact-finder-$VERSION"
 STAGE="$ROOT/dist/release/$NAME"
 ZIP="$ROOT/dist/release/$NAME.zip"
@@ -21,8 +21,8 @@ cp "$ROOT/java/dist/prosegur-contact-finder.jar" "$STAGE/linux/"
 cp "$ROOT/linux/prosegur-contact-finder" "$STAGE/linux/"
 chmod +x "$STAGE/linux/prosegur-contact-finder"
 
-cat > "$STAGE/windows/LEEME.txt" <<'EOF'
-Prosegur Contact Finder 1.0.0 (Windows)
+cat > "$STAGE/windows/LEEME.txt" <<EOF
+Prosegur Contact Finder $VERSION (Windows)
 =======================================
 
 Ejecuta prosegur-contact-finder.exe desde PowerShell o CMD:
@@ -39,8 +39,8 @@ El ejecutable incluye los datos. Para usar datos propios, crea una carpeta
 No requiere instalar .NET. Consulta README.md y docs/ para más información.
 EOF
 
-cat > "$STAGE/linux/LEEME.txt" <<'EOF'
-Prosegur Contact Finder 1.0.0 (Linux/macOS)
+cat > "$STAGE/linux/LEEME.txt" <<EOF
+Prosegur Contact Finder $VERSION (Linux/macOS)
 ===========================================
 
 Requiere Java 17 o superior. Desde una terminal:

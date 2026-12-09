@@ -164,7 +164,9 @@ public final class DataStore {
         String f = normalize(country);
         String code = normalize(hit.countryCode());
         String name = normalize(hit.country());
-        return f.equals(code) || f.equals(name) || name.contains(f)
+        // Los códigos cortos (ES, US, UK...) deben coincidir exactamente para
+        // evitar que "ES" case con "Estados Unidos" por subcadena.
+        return f.equals(code) || f.equals(name) || (f.length() >= 3 && name.contains(f))
                 || (hit.type().equals("person") && f.equals("global") && code.equals("global"));
     }
 

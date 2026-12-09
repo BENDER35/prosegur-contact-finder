@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.1] - 2026-12-09
+
+### Corregido
+
+- El filtro `--country` ya no confunde códigos cortos con nombres: `--country ES`
+  solo devuelve España y no incluye «Estados Unidos» por coincidencia parcial.
+  Los códigos de dos o tres letras deben coincidir exactamente; los nombres
+  completos siguen admitiendo búsquedas por subcadena.
+- Nueva prueba de regresión que verifica que `--country ES` y `--country US`
+  devuelven únicamente los países esperados en ambas implementaciones.
+- Los ficheros `LEEME.txt` del paquete muestran la versión correcta de forma
+  automática.
+
 ## [1.0.0] - 2026-12-09
 
 Primera versión pública.

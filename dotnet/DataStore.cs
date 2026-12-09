@@ -146,7 +146,9 @@ public sealed class DataStore
         var f = Normalize(country);
         var code = Normalize(hit.CountryCode);
         var name = Normalize(hit.Country);
-        return f == code || f == name || name.Contains(f)
+        // Short codes (ES, US, UK...) must match exactly so that "ES" does not
+        // match "Estados Unidos" as a substring.
+        return f == code || f == name || (f.Length >= 3 && name.Contains(f, StringComparison.Ordinal))
             || (hit.Type == "person" && f == "global" && code == "global");
     }
 

@@ -25,8 +25,8 @@ run_java() { java -jar "$JAR" "$@"; }
 run_dotnet() { "$DOTNET_BIN" "$@"; }
 
 echo "== Pruebas básicas =="
-run_java version | grep -q "1.0.0" || fail "version Java"
-run_dotnet version | grep -q "1.0.0" || fail "version .NET"
+run_java version | grep -q "1.0.1" || fail "version Java"
+run_dotnet version | grep -q "1.0.1" || fail "version .NET"
 ok "version"
 
 run_java --help | grep -qi "search" || fail "ayuda Java"
@@ -48,6 +48,25 @@ ok "búsqueda por nombre"
 run_java search Madrid --type contacts --country ES | grep -q "Delegación Madrid" || fail "filtros Java"
 run_dotnet search Madrid --type contacts --country ES | grep -q "Delegación Madrid" || fail "filtros .NET"
 ok "filtros de país y tipo"
+
+run_java contacts --country ES --format json > "$WORK/es-java.json"
+run_dotnet contacts --country ES --format json > "$WORK/es-dotnet.json"
+run_java contacts --country US --format json > "$WORK/us-java.json"
+python3 - "$WORK/es-java.json" "$WORK/es-dotnet.json" "$WORK/us-java.json" <<'PY'
+import json, sys
+es_j = json.load(open(sys.argv[1], encoding="utf-8"))
+es_d = json.load(open(sys.argv[2], encoding="utf-8"))
+us = json.load(open(sys.argv[3], encoding="utf-8"))
+def codes(doc):
+    return {r["country_code"] for r in doc["results"]}
+if codes(es_j) != {"ES"} or codes(es_d) != {"ES"}:
+    raise SystemExit(f"--country ES devolvió países incorrectos: {codes(es_j)} / {codes(es_d)}")
+if es_j["count"] != 10 or es_d["count"] != 10:
+    raise SystemExit(f"--country ES recuento inesperado: {es_j['count']} / {es_d['count']}")
+if codes(us) != {"US"} or us["count"] != 36:
+    raise SystemExit(f"--country US devolvió {codes(us)} ({us['count']})")
+PY
+ok "filtro de país exacto (ES no casa con Estados Unidos)"
 
 run_java contacts --country MX --format csv | head -1 | grep -q "^type,id,name" || fail "csv Java"
 run_dotnet contacts --country MX --format csv | head -1 | grep -q "^type,id,name" || fail "csv .NET"
