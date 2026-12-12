@@ -209,3 +209,20 @@ Este proyecto no está afiliado oficialmente a Prosegur. Los datos se recopilan 
 ## Licencia
 
 MIT. Consulta [LICENSE](LICENSE).
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`dotnet/ProsegurContactFinder.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/prosegur-contact-finder.cmd` / `windows/prosegur-contact-finder.ps1`, o el proyecto .NET: `dotnet/ProsegurContactFinder.csproj` | `powershell -ExecutionPolicy Bypass -File windows\prosegur-contact-finder.ps1 --list` · `windows\prosegur-contact-finder.cmd` |
+| Android (APK) | `android/prosegur-contact-finder.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/prosegur-contact-finder.sh` | `bash termux/prosegur-contact-finder.sh --install` · `bash termux/prosegur-contact-finder.sh --list` · `bash termux/prosegur-contact-finder.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/prosegur-contact-finder · GitLab: https://gitlab.com/BENDER_5000/prosegur-contact-finder
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
